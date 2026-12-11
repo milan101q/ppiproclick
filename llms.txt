@@ -1,0 +1,21 @@
+# PPiPro.Click
+
+> Pre-purchase inspection (PPI) web app for vehicle inspectors, dealers, mobile mechanics and appraisers. An inspector runs the inspection on any phone, tablet or desktop browser and sends the customer a branded PDF report by text, email or link. Sold as a one-time purchase: Solo $499 (one inspector), Team $799 (up to 10 inspectors with an admin). No subscription.
+
+## What it does
+- VIN decodes itself (year, make, model) once all 17 characters are entered.
+- Editable inspection checklist; each item rated Good, May Need Attention, Immediate Attention or N/A. Unrated items are left off the report.
+- Six-level condition grid (Poor to Excellent) across 26 components.
+- Photos captioned and compressed in the browser; finished reports are typically 1-2 MB.
+- White-label letterhead: the inspector's logo, business details, disclaimer and signature.
+- Inspection form and report each set to English, Spanish or Portuguese. The inspector's notes are translated into the report language and reviewed before printing.
+- Seven report types: Pre-Purchase Inspection, Total Loss, Diminished Value, Classic Vehicle, Finance, Auction Arbitration, Market Value.
+- Drafts, searchable report history, cloning a past report, attaching supporting documents.
+- Team plan: separate logins and signatures per inspector, admin approval of new inspectors, admin access to all reports.
+
+## Links
+- Home and pricing: https://ppipro.click/
+- Sample report (PDF): https://drive.google.com/file/d/1UNwoP0-afv_6oDt0GK5LAlt2caQnpYX_/view
+- Contact: WhatsApp +1 (737) 349-2749
+
+Made by Web App Solutions LLC.
